@@ -5,7 +5,7 @@
 * [Docker](https://www.docker.com/) e [docker-compose](https://docs.docker.com/compose/install/)
 * [node](https://nodejs.org/en/) >= 8.0.0
 
-## cliente
+## Cliente
 
 ### com o yarn
 
@@ -27,7 +27,7 @@ rode o client. Ele estará disponível na porta 8080 por default.
 
 `npm run serve`
 
-## servidor
+## Servidor
 
 vá a pasta web/server/ e rode o build do servidor pelo Docker:
 
@@ -36,3 +36,8 @@ vá a pasta web/server/ e rode o build do servidor pelo Docker:
 rode o servidor. Ele escuta por default na porta 8081.
 
 `docker-compose up`
+
+# Configurações necessárias
+
+* É preciso alterar o conteúdo das variáveis de ambiente no arquivo `.env` na pasta `web/`.
+* para redirecionar a URL do servidor no client é preciso alterar o `.env` na pasta `web/client`.
