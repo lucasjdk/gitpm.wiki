@@ -40,7 +40,7 @@ rode o servidor. Ele escuta por default na porta 8081.
 # Configurações necessárias
 
 * É preciso alterar o conteúdo das variáveis de ambiente no arquivo `.env` na pasta `web/`.
-* para redirecionar a URL do servidor no client é preciso alterar o `.env` na pasta `web/client`.
+* para redirecionar a URL do client para o servidor é preciso alterar o `.env` na pasta `web/client`.
 
 # Sobre o banco de dados
 
