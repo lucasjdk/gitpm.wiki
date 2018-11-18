@@ -35,7 +35,7 @@ vá a pasta web/server/ e rode o build do servidor pelo Docker:
 
 rode o servidor. Ele escuta por default na porta 8081.
 
-`docker-compose up`
+`docker-compose up server`
 
 # Configurações necessárias
 
